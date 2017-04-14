@@ -1,2 +1,2 @@
 Welcome to the Webprogramming_Final_Project wiki!
-![](http://imgur.com/ZuMFmbG)
+[Imgur](http://i.imgur.com/ZuMFmbG.jpg)
